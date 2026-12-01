@@ -2,7 +2,10 @@
 
 **Senior VoIP Engineer · SIP/RTP · Contact Center Systems**
 
-I’m a Software Engineering graduate with over five years of experience in VoIP and telephony. I design and troubleshoot call flows, configure SIP trunks and SBCs, secure voice infrastructure, and integrate telephony systems with AI and CRM platforms.
+Senior VoIP Engineer with 5+ years of hands-on experience designing, deploying, and troubleshooting carrier-grade
+VoIP environments built on SIP, RTP, Asterisk, FreePBX, and VitalPBX. Strong background in resolving complex SIP/
+NAT issues and managing SIP trunks, gateways, SBCs, and PBX systems. Experienced across Tier 1, 2 and 3 support,
+with a proven ability to improve call quality and service availability
 
 ## Technical skills
 
