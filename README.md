@@ -1,6 +1,6 @@
 # Hi, I’m Ahmed Rabie
 
-**Senior VoIP Engineer · SIP/RTP · Contact Center Systems**
+**Senior VoIP Engineer 
 
 Senior VoIP Engineer with 5+ years of hands-on experience designing, deploying, and troubleshooting carrier-grade
 VoIP environments built on SIP, RTP, Asterisk, FreePBX, and VitalPBX. Strong background in resolving complex SIP/
