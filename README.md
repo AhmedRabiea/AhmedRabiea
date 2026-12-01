@@ -1,21 +1,22 @@
 # Hi, I’m Ahmed Rabie
 
-**Senior Web Engineer · Real-time Communications & VoIP**
+**Senior VoIP Engineer · SIP/RTP · Contact Center Systems**
 
-I’m a Software Engineering graduate with over five years of experience across web development and VoIP. I build web applications and integrate them with real-time communications systems, from browser-based calling interfaces to SIP routing and contact center workflows.
+I’m a Software Engineering graduate with over five years of experience in VoIP and telephony. I design and troubleshoot call flows, configure SIP trunks and SBCs, secure voice infrastructure, and integrate telephony systems with AI and CRM platforms.
+
+## Technical skills
+
+| Area | Skills and technologies |
+| --- | --- |
+| PBX & SIP platforms | Asterisk, FreePBX, VitalPBX, Bicom, Kamailio |
+| Signaling & media | SIP, RTP, SIP trunking, Session Border Controllers (SBCs) |
+| Call flows & troubleshooting | Dialplans, IVRs, queues, call routing, SIP signaling and RTP media troubleshooting |
+| Integrations | VoIP–AI and CRM integrations |
+| VoIP security | Encryption, firewalls, and compliance requirements |
 
 ## Currently building Veyra AI
 
 **Veyra AI** is a multi-tenant contact center platform that brings voice calls, WhatsApp conversations, and reporting into one workspace. I’m working on AI agents that can handle customer interactions, summarize calls and chats, and surface operational insights for contact center teams.
-
-## Technical skills
-
-| Area | Technologies |
-| --- | --- |
-| Frontend | JavaScript, TypeScript, React, Next.js, Svelte, Astro, Tailwind CSS, shadcn/ui |
-| Backend & data | Node.js, REST APIs, PostgreSQL |
-| Real-time communications | Asterisk, Kamailio, SIP, RTP, WebRTC |
-| Infrastructure | Linux, Docker, Git |
 
 ## Connect
 
